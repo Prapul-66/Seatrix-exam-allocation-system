@@ -54,18 +54,18 @@ flowchart LR
 | Backend (planned) | Django, Django REST Framework |
 | Database (planned) | PostgreSQL |
 
-## 🚀 Getting Started
+<!-- ## 🚀 Getting Started
 ```bash
 git clone <your-repo-url>
 cd <project-folder>
 npm install
 npm run dev
-```
+``` -->
 
 ## 🗺️ Roadmap
 1. **Phase 1:** Frontend with sample data
 2. **Phase 2:** Django API and authentication
 3. **Phase 3:** Testing and deployment
 
-## 👤 Author
-**Namilakonda Sai Prapul**
+<!-- ## 👤 Author
+**Namilakonda Sai Prapul** -->
